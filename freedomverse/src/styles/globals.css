@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: #f1eadf;
+  background: #0b0b0a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 80% 10%, rgba(231,138,47,.08), transparent 28%),
+    #0b0b0a;
+}
+
+h1,h2,h3,h4 { font-family: "Playfair Display", Georgia, serif; }
+
+::selection { background: #e78a2f; color: #0b0b0a; }
+
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-track { background: #0b0b0a; }
+::-webkit-scrollbar-thumb { background: #594737; border-radius: 999px; }
+
+.paper-texture {
+  background-image:
+    linear-gradient(rgba(255,255,255,.02), rgba(255,255,255,.02)),
+    radial-gradient(rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: auto, 5px 5px;
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* ========================================
+   FREEDOMVERSE HISTORICAL MAP
+======================================== */
+
+.freedom-map {
+  height: 400px;
+  width: 100%;
+  background: #111;
+}
+
+/* Dark historical-looking map */
+.freedom-map .leaflet-tile {
+  filter:
+    grayscale(1)
+    brightness(0.55)
+    contrast(1.15)
+    sepia(0.2);
+}
+
+/* Remove the default white popup styling */
+.freedom-map .leaflet-popup-content-wrapper,
+.freedom-map .leaflet-popup-tip {
+  background: #111;
+  color: #f1eadf;
+  border: 1px solid rgba(255,255,255,.1);
+}
+
+.freedom-map .leaflet-popup-content {
+  margin: 16px;
+  width: 260px !important;
+}
+
+.map-popup .popup-year {
+  color: #e78a2f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.map-popup h3 {
+  margin: 5px 0 4px;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.map-popup strong {
+  display: block;
+  margin-bottom: 10px;
+  color: rgba(255,255,255,.7);
+  font-size: 13px;
+}
+
+.map-popup p {
+  margin: 0;
+  color: rgba(255,255,255,.55);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.popup-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 12px;
+}
+
+.popup-people span {
+  border: 1px solid rgba(231,138,47,.25);
+  border-radius: 999px;
+  padding: 4px 8px;
+  color: #e78a2f;
+  font-size: 10px;
+}
+
+.freedom-map .leaflet-control-zoom a {
+  background: #111;
+  color: #f1eadf;
+  border-color: rgba(255,255,255,.1);
+}
+.leaflet-interactive {
+  transition:
+    fill 0.3s ease,
+    stroke 0.3s ease,
+    stroke-width 0.3s ease;
+}
+
+.freedom-map .leaflet-control-zoom a:hover {
+  background: #222;
+  color: #e78a2f;
+}
+
+.freedom-map .leaflet-control-attribution {
+  background: rgba(0,0,0,.7) !important;
+  color: rgba(255,255,255,.4);
+}
+
+.freedom-map .leaflet-control-attribution a {
+  color: #e78a2f;
+}
+
+@media (max-width: 758px) {
+  .freedom-map {
+    height: 500px;
+  }
+}

@@ -1,0 +1,12 @@
+export const events = [
+  { id: "1857", year: "1857", title: "Revolt of 1857", location: "Meerut, Delhi, Jhansi and other centres", people: ["rani-lakshmibai", "mangal-pandey"], description: "A major uprising against British East India Company rule spread across northern and central India." },
+  { id: "1885", year: "1885", title: "Formation of the Indian National Congress", location: "Bombay", people: [], description: "The Indian National Congress was founded, becoming a major platform of Indian political activity." },
+  { id: "1905", year: "1905", title: "Swadeshi Movement", location: "Bengal", people: [], description: "The movement emerged in response to the partition of Bengal and promoted boycott and indigenous enterprise." },
+  { id: "1919", year: "1919", title: "Jallianwala Bagh", location: "Amritsar", people: [], description: "British troops fired on a gathering at Jallianwala Bagh on 13 April 1919, causing a major political shock." },
+  { id: "1920", year: "1920", title: "Non-Cooperation Movement", location: "India", people: ["mahatma-gandhi"], description: "A nationwide campaign encouraged Indians to withdraw cooperation from colonial institutions." },
+  { id: "1930", year: "1930", title: "Dandi March", location: "Sabarmati to Dandi", people: ["mahatma-gandhi"], description: "Gandhi led the Salt March from Sabarmati Ashram to Dandi, launching a major phase of civil disobedience." },
+  { id: "1931", year: "1931", title: "Execution of Bhagat Singh, Rajguru and Sukhdev", location: "Lahore", people: ["bhagat-singh"], description: "Bhagat Singh, Rajguru and Sukhdev were executed on 23 March 1931." },
+  { id: "1942", year: "1942", title: "Quit India Movement", location: "Mumbai and across India", people: ["aruna-asaf-ali"], description: "The Quit India Movement demanded an end to British rule and led to widespread protests and arrests." },
+  { id: "1943", year: "1943–45", title: "Indian National Army", location: "Southeast Asia and Burma", people: ["subhas-chandra-bose"], description: "The INA under Subhas Chandra Bose sought to fight British rule and advance India's independence." },
+  { id: "1947", year: "1947", title: "Independence", location: "New Delhi", people: [], description: "India became independent on 15 August 1947, accompanied by the Partition of British India." }
+];
